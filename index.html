@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harshal Kane | Data Scientist &amp; Senior Data Analyst</title>
+<meta name="description" content="Harshal Kane: Senior Data Analyst moving into Data Science. 6+ years in banking and fintech (Bank of America, PayPal). Machine-learning projects with live demos.">
+<style>
+  :root{
+    --ink:#1b1f24; --muted:#5b6470; --line:#e4e7eb; --bg:#fbfbfa; --card:#fff;
+    --accent:#d6453d; --accent-soft:#fdecea; --blue:#2f6fae; --blue-soft:#eaf2fa; --dark:#14181d;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+  a{color:var(--blue)}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;z-index:10;background:rgba(20,24,29,.92);backdrop-filter:blur(8px)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  nav .brand{color:#fff;font-weight:700;text-decoration:none}
+  nav .links{display:flex;gap:22px}
+  nav .links a{color:#c9ced5;text-decoration:none;font-size:15px}
+  nav .links a:hover{color:#fff}
+  header{background:var(--dark);color:#fff;padding:80px 0 88px}
+  .eyebrow{color:#f2a29d;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+  header h1{font-size:52px;line-height:1.1;margin:12px 0 14px}
+  header .role{font-size:24px;color:#e6e9ed;margin:0 0 18px;font-weight:500}
+  header p.lede{font-size:19px;color:#c9ced5;max-width:680px;margin:0 0 32px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none;font-size:15px}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.primary:hover{background:#bf3a33}
+  .btn.ghost{border:1px solid #4a525c;color:#fff}
+  .btn.ghost:hover{background:#232930}
+  .btn.light{border:1px solid var(--line);color:var(--ink);background:var(--card)}
+  .btn.light:hover{border-color:#c5cad1}
+  .btn.sm{padding:8px 14px;font-size:14px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px;max-width:860px}
+  .stats div{border-left:2px solid #3a424c;padding-left:14px}
+  .stats b{display:block;font-size:28px;color:#fff}
+  .stats span{color:#aab2bc;font-size:14px}
+  section{padding:72px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:32px;margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 36px;max-width:680px}
+  .grid{display:grid;gap:20px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+  .card h3{margin:0 0 6px;font-size:19px}
+  .card p{margin:0;color:var(--muted);font-size:16px}
+  .job{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+  .job:first-of-type{border-top:none;padding-top:0}
+  .job .co{font-weight:700;font-size:20px}
+  .job .co small{display:block;font-weight:500;color:var(--muted);font-size:15px;margin-top:2px}
+  .job ul{margin:0;padding-left:20px}
+  .job li{margin-bottom:8px}
+  .num{color:var(--accent);font-weight:700}
+  .proj{display:flex;flex-direction:column}
+  .proj .emoji{font-size:30px;line-height:1;margin-bottom:14px}
+  .proj .result{background:var(--blue-soft);color:var(--blue);font-weight:700;border-radius:8px;padding:8px 12px;
+                font-size:15px;margin:16px 0;display:inline-block;align-self:flex-start}
+  .proj .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+  .proj .tags span{font-size:13px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+  .proj .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+  .skillgroup h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 12px}
+  .edu .card h3{font-size:18px}
+  #contact{background:var(--dark);color:#fff;border-bottom:none}
+  #contact .sub{color:#c9ced5}
+  footer{background:var(--dark);color:#8b939d;font-size:14px;padding:0 0 40px}
+  @media (max-width:800px){
+    nav .links{display:none}
+    header h1{font-size:38px} header .role{font-size:20px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .g3,.g2{grid-template-columns:1fr}
+    .job{grid-template-columns:1fr;gap:10px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Harshal Kane</a>
+    <div class="links">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+      <a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap">
+    <div class="eyebrow">New York City · Open to data science roles</div>
+    <h1>Harshal Kane</h1>
+    <p class="role">Senior Data Analyst moving into Data Science</p>
+    <p class="lede">6+ years turning messy banking and fintech data into business decisions at Bank of America, PayPal and Cognizant. Now building end-to-end machine-learning projects, from raw data to live web apps.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/harshalkane" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/Hkane2" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="stats">
+      <div><b>6+ yrs</b><span>banking &amp; fintech analytics</span></div>
+      <div><b>17%</b><span>retention lift at PayPal</span></div>
+      <div><b>2M+</b><span>users reached by A/B tests</span></div>
+      <div><b>3</b><span>live ML apps</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p class="sub">I've spent my career at the point where data meets business decisions. In banking I made sure risk numbers could be trusted; in fintech I helped keep customers from leaving. Now I'm adding machine learning to that toolkit, so I can predict what will happen, not just report what did.</p>
+    <div class="grid g3">
+      <div class="card"><h3>Business first</h3><p>I start from the decision a team needs to make, then work back to the data and the model.</p></div>
+      <div class="card"><h3>Trustworthy numbers</h3><p>Years of data-quality work in banking mean I test and check results before anyone acts on them.</p></div>
+      <div class="card"><h3>End to end</h3><p>I take projects all the way to working apps that non-technical people can actually use.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">Highlights from my analytics career.</p>
+    <div class="job">
+      <div class="co">PayPal</div>
+      <ul>
+        <li>Built churn and retention analytics that helped lift monthly retention by <span class="num">17%</span> for a target customer segment.</li>
+        <li>Designed a customer segmentation framework (RFM + K-Means clustering) to tailor campaigns.</li>
+        <li>Ran A/B tests reaching <span class="num">2M+ users</span>.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="co">Bank of America</div>
+      <ul>
+        <li>Defined <span class="num">40+</span> risk KPIs used in reporting.</li>
+        <li>Built SQL data-quality controls catching <span class="num">150+</span> data breaks a quarter, supporting <span class="num">99.8%</span> reporting accuracy.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="co">Cognizant</div>
+      <ul>
+        <li>Data analytics work that is part of my 6+ years in the field.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Each one is a complete machine-learning project with a live app you can try in your browser. No setup needed.</p>
+    <div class="grid g3">
+      <div class="card proj">
+        <div class="emoji">📉</div>
+        <h3>Customer Churn Predictor</h3>
+        <p>Spots telecom customers who are about to cancel, explains why, and tells a retention team who to call first.</p>
+        <span class="result">Catches 98% of leaving customers</span>
+        <div class="tags"><span>XGBoost</span><span>SHAP</span><span>MLflow</span><span>Streamlit</span></div>
+        <div class="actions">
+          <a class="btn primary sm" href="https://telco-churn-wqufzv9zas5p3hwsx7uia6.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
+          <a class="btn light sm" href="https://hkane2.github.io/telco-churn/">Case study</a>
+          <a class="btn light sm" href="https://github.com/Hkane2/telco-churn" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+      <div class="card proj">
+        <div class="emoji">❤️</div>
+        <h3>Heart Disease Predictor</h3>
+        <p>Estimates a patient's heart-disease risk from 11 routine clinical measurements.</p>
+        <span class="result">89.7% accuracy</span>
+        <div class="tags"><span>Logistic Regression</span><span>scikit-learn</span><span>Streamlit</span></div>
+        <div class="actions">
+          <a class="btn primary sm" href="https://heart-disease-predictor-qzzh9rz32sxc4mhtaxdrnm.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
+          <a class="btn light sm" href="https://github.com/Hkane2/heart-disease-predictor" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+      <div class="card proj">
+        <div class="emoji">💰</div>
+        <h3>Insurance Charges Predictor</h3>
+        <p>Predicts a person's yearly medical insurance cost, using a custom smoker × obesity feature that sharpened accuracy.</p>
+        <span class="result">Explains 90.5% of cost variation</span>
+        <div class="tags"><span>Linear Regression</span><span>Feature engineering</span><span>Streamlit</span></div>
+        <div class="actions">
+          <a class="btn primary sm" href="https://insurance-charges-predictor-2wu8yj3ajesyy7g8knkx42.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
+          <a class="btn light sm" href="https://github.com/Hkane2/insurance-charges-predictor" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">The tools I use day to day.</p>
+    <div class="grid g3">
+      <div class="skillgroup"><h3>Programming &amp; ML</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">XGBoost</span><span class="chip">SHAP</span></div></div>
+      <div class="skillgroup"><h3>Data engineering</h3><div class="chips"><span class="chip">Snowflake</span><span class="chip">dbt</span><span class="chip">Airflow</span><span class="chip">Git</span></div></div>
+      <div class="skillgroup"><h3>BI &amp; apps</h3><div class="chips"><span class="chip">Tableau</span><span class="chip">Power BI</span><span class="chip">Streamlit</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="edu">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="grid g2" style="margin-top:28px">
+      <div class="card"><h3>MBA (in progress)</h3><p>New England College</p></div>
+      <div class="card"><h3>MS in Information Systems</h3><p>Stevens Institute of Technology</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p class="sub">I'm open to data science and senior analytics roles in fintech, banking and retail, based in New York City. The best way to reach me is LinkedIn.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://www.linkedin.com/in/harshalkane" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/Hkane2" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">© Harshal Kane</div>
+</footer>
+
+</body>
+</html>
